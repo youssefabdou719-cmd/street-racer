@@ -1,0 +1,11 @@
+{
+  "name": "STREET RACER",
+  "short_name": "Street Racer",
+  "description": "A 3D street racing game",
+  "start_url": "./street_racer_garage_v9.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#101010",
+  "theme_color": "#101010"
+}
